@@ -34,7 +34,7 @@ bot.acceptFriend(ID)
 ```python
 bot.removeRelationship(ID)
 ```
-### send friend request
+### block user
 ```blockUser()```
 ```python
 bot.blockUser(ID)
