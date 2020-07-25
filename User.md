@@ -39,3 +39,27 @@ bot.removeRelationship(ID)
 ```python
 bot.blockUser(ID)
 ```
+### Edit Name
+```changeName()```
+```python
+bot.changeName(Name)
+```
+### Set Status
+| Status Type | description |
+| ------ | ------ |
+| 0 | Online |
+| 1 | Idle |
+| 2 | Do Not Disturb |
+| 3 | Invisible |
+| '' | Clear |
+| 'TEXT" | Custom |
+
+```setStatus()```
+```python
+bot.setStatus(status)
+```
+### Set Avatar
+```setAvatar()```
+```python
+bot.setAvatar('Image Path')
+```
