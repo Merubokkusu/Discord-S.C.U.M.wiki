@@ -1,4 +1,5 @@
 The following functions read your current session settings. Update can be set to False in order to not spam websockets.
+```python
 read(update=True)     
 getAnalyticsToken(update=True)     
 getConnectedAccounts(update=True)     
@@ -78,3 +79,4 @@ getUserGuildSettings(update=True,guildID=None)
 getUserSettings(update=True)     
 getOptionsForUserSettings(update=True)     
 getWebsocketVersion(update=True)     
+```
