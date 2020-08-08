@@ -29,7 +29,7 @@ bot.requestFriend(ID)
 ```python
 bot.acceptFriend(ID)
 ```
-### remove friend or unblock user
+### remove friend / unblock user / delete outgoing friend request / reject incoming friend request
 ```removeRelationship()```
 ```python
 bot.removeRelationship(ID)
