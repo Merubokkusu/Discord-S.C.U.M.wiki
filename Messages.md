@@ -1,7 +1,18 @@
-### get message(s)
-```getMessage(ChannelID,num=1)```
+### get all/search messages in a guild
+```getMessages(guildID,channelID=None,userID=None,mentionsUserID=None,has=None,beforeDate=None,afterDate=None,textSearch=None,waitTime=1)```
 ```python
-bot.getMessage("383003333751856129")
+bot.getMessages("267624335836053506")
+```
+* input types for the search feature: 
+  * channelID,userID,mentionsUserID are lists of either ints or strings
+  * has and textSearch are lists of strings
+  * beforeDate and afterDate are ints
+  * waitTime is an int or double (time to wait in between requesting each page of results)
+
+### get recent (up to 100) messages in a channel (or direct message)
+```getRecentMessage(ChannelID,num=1)```
+```python
+bot.getRecentMessage("383003333751856129")
 ```
 ### send text message
 ```sendMessage(ChannelID,message,embed='',tts=False)```
@@ -13,7 +24,6 @@ bot.sendMessage("383003333751856129","Hello You :)")
 ```python
 bot.sendFile("383003333751856129","https://thiscatdoesnotexist.com/",True)
 ```
-
 ### send embed
 ```sendMessage(ChannelID,message,embed='',tts=False)```
 ```python
