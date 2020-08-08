@@ -5,8 +5,9 @@ bot.getMessages("267624335836053506")
 ```
 * input types for the search feature: 
   * channelID,userID,mentionsUserID are lists of either ints or strings
-  * has and textSearch are lists of strings
+  * has is a list of strings
   * beforeDate and afterDate are ints
+  * textSearch is a string
   * waitTime is an int or double (time to wait in between requesting each page of results)
 
 ### get recent (up to 100) messages in a channel (or direct message)
