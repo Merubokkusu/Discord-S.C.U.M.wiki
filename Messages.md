@@ -10,10 +10,10 @@ bot.getMessages("267624335836053506")
   * textSearch is a string
   * waitTime is an int or double (time to wait in between requesting each page of results)
 
-### get recent (up to 100) messages in a channel (or direct message)
-```getRecentMessage(ChannelID,num=1)```
+### get recent (up to 100 before a given time (indicated as a snowflake)) messages in a channel (or direct message)
+```getRecentMessage(ChannelID,num=1,beforeDate=None)```
 ```python
-bot.getRecentMessage("383003333751856129")
+bot.getRecentMessage("383003333751856129") #if beforeDate not given, then most recent message(s) will be returned
 ```
 ### send text message
 ```sendMessage(ChannelID,message,embed='',tts=False)```
