@@ -31,6 +31,7 @@ bot.sendMessage("383003333751856129","Hello You :)")
 ```python
 bot.sendFile("383003333751856129","https://thiscatdoesnotexist.com/",True)
 ```
+* spoiler images: rename image to SPOILER_imagename.jpg (or whatever extension it has)
 ### send embed
 ```sendMessage(ChannelID,message,embed='',tts=False)```
 ```python
