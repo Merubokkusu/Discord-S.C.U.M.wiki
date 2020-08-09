@@ -20,6 +20,12 @@ bot.getRecentMessage("383003333751856129")
 ```python
 bot.sendMessage("383003333751856129","Hello You :)")
 ```
+* bold message: \*\*test\*\*
+* italicized message: \*test\*
+* strikethrough message: \~\~test\~\~
+* quoted message: \> test
+* code: \`test\`
+* spoiler: \|\|test\|\|
 ### send file
 ```sendFile(channelID,filelocation,isurl=False,message="")```
 ```python
