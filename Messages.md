@@ -1,4 +1,4 @@
-### get all/search messages in a guild
+### get all/search messages in a guild, the difference between this and searchMessages is that getMessages looks through all messages and only returns the target messages (not the messages around the target messages)
 ```getMessages(guildID,channelID=None,userID=None,mentionsUserID=None,has=None,beforeDate=None,afterDate=None,textSearch=None,waitTime=1)```
 ```python
 bot.getMessages("267624335836053506")
@@ -42,5 +42,40 @@ embed.fields('Hello!',':yum:')
 embed.fields(':smile:','Testing :)')
 embed.author('Tester')
 bot.sendMessage("383006063751856129","",embed.read())
-
+```
+### search messages
+```searchMessages(guildID,channelID=None,userID=None,mentionsUserID=None,has=None,beforeDate=None,afterDate=None,textSearch=None,afterNumResults=None)```
+```python
+bot.searchMessages("267624335836053506",textSearch="hello")
+```
+* input types for the search feature: 
+  * channelID,userID,mentionsUserID are lists of either ints or strings
+  * has is a list of strings
+  * beforeDate and afterDate are ints
+  * textSearch is a string
+  * afterNumResults is an int (multiples of 25)
+### send typing action
+```typingAction(channelID)```
+```python
+bot.typingAction("267624335836053506")
+```
+### delete message
+```deleteMessage(channelID,messageID)```
+```python
+bot.deleteMessage("267624335836053506","711254483669352469")
+```
+### pin message
+```pinMessage(channelID,messageID)```
+```python
+bot.pinMessage("267624335836053506","711254483669352469")
+```
+### un-pin message
+```unPinMessage(channelID,messageID)```
+```python
+bot.unPinMessage("267624335836053506","711254483669352469")
+```
+### get pinned messages
+```getPins(channelID)```
+```python
+bot.getPins("267624335836053506")
 ```
