@@ -1,16 +1,4 @@
-### get all/search messages in a guild, the difference between this and searchMessages is that getMessages looks through all messages and only returns the target messages (not the messages around the target messages)
-```getMessages(guildID,channelID=None,userID=None,mentionsUserID=None,has=None,beforeDate=None,afterDate=None,textSearch=None,waitTime=1)```
-```python
-bot.getMessages("267624335836053506")
-```
-* input types for the search feature: 
-  * channelID,userID,mentionsUserID are lists of either ints or strings
-  * has is a list of strings
-  * beforeDate and afterDate are ints
-  * textSearch is a string
-  * waitTime is an int or double (time to wait in between requesting each page of results)
-
-### get recent (up to 100 before a given time (indicated as a snowflake)) messages in a channel (or direct message)
+### get messages in a channel
 ```getRecentMessage(ChannelID,num=1,beforeDate=None)```
 ```python
 bot.getRecentMessage("383003333751856129") #if beforeDate not given, then most recent message(s) will be returned
@@ -43,7 +31,7 @@ embed.fields(':smile:','Testing :)')
 embed.author('Tester')
 bot.sendMessage("383006063751856129","",embed.read())
 ```
-### search messages
+### search messages (if only guildID is provided, this will return most recent messages in that guild). format 25 grouped results per page, ~4 messages in each group, target messages have key "hit" in them). If you'd like to filter searchMessages to only return the messages you searched for, use filterSearchResults
 ```searchMessages(guildID,channelID=None,userID=None,mentionsUserID=None,has=None,beforeDate=None,afterDate=None,textSearch=None,afterNumResults=None)```
 ```python
 bot.searchMessages("267624335836053506",textSearch="hello")
@@ -54,6 +42,12 @@ bot.searchMessages("267624335836053506",textSearch="hello")
   * beforeDate and afterDate are ints
   * textSearch is a string
   * afterNumResults is an int (multiples of 25)
+### filter search results
+```filterSearchResults(searchResponse)```
+```python
+searchResponse = bot.searchMessages("267624335836053506",textSearch="hello")
+bot.filterSearchResults(searchResponse)
+```
 ### send typing action
 ```typingAction(channelID)```
 ```python
