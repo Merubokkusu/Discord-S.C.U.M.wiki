@@ -31,7 +31,8 @@ embed.fields(':smile:','Testing :)')
 embed.author('Tester')
 bot.sendMessage("383006063751856129","",embed.read())
 ```
-### search messages (if only guildID is provided, this will return most recent messages in that guild). format 25 grouped results per page, ~4 messages in each group, target messages have key "hit" in them). If you'd like to filter searchMessages to only return the messages you searched for, use filterSearchResults
+### search messages     
+(if only guildID is provided, this will return most recent messages in that guild). format 25 grouped results per page, ~4 messages in each group, target messages have key "hit" in them). If you'd like to filter searchMessages to only return the messages you searched for, use filterSearchResults
 ```searchMessages(guildID,channelID=None,userID=None,mentionsUserID=None,has=None,beforeDate=None,afterDate=None,textSearch=None,afterNumResults=None)```
 ```python
 bot.searchMessages("267624335836053506",textSearch="hello")
